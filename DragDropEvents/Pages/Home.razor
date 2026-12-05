@@ -1,6 +1,6 @@
 ﻿@page "/"
 
-@using Syncfusion.Blazor.Schedule
+
 
 <div>
     <div class='scheduler-title-container'>Doctor's Appointments</div>
@@ -26,7 +26,7 @@
 
 @code {
 
-    SfSchedule<AppointmentDataModel> ScheduleReference;
+    SfSchedule<AppointmentDataModel> ScheduleReference = default!;
 
     public async void OnTreeViewDragStop(DragAndDropEventArgs args)
     {
@@ -58,7 +58,7 @@
     {
         public int Id { get; set; }
 
-        public string Name { get; set; }
+        public string Name { get; set; } = "";
     }
 
     List<TreeViewModel> TreeViewData = new List<TreeViewModel>
@@ -75,7 +75,7 @@
     {
         public int Id { get; set; }
 
-        public string Subject { get; set; }
+        public string Subject { get; set; } = "";
 
         public DateTime StartTime { get; set; }
 

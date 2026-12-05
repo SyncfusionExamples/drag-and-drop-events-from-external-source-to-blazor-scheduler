@@ -11,13 +11,13 @@ A quick start Blazor project that helps you to learn how to drag an item from an
 
 ## Prerequisites
 
-* Visual Studio 2022
-* .NET 5.0 or higher
+* Visual Studio 2026 (or VS 2022 17.14+)
+* .NET 10 SDK
 
 ## How to Run the Project
 
 1. Checkout this project to your local machine
-2. Open the solution file using Visual Studio 2022
+2. Open the solution file using Visual Studio 2026 (or VS 2022 17.14+)
 3. Build the solution to restore the required NuGet packages
 4. Press `F5` to start the application
 

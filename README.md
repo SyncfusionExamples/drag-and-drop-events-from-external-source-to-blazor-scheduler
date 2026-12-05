@@ -1,6 +1,6 @@
 # Drag and Drop Events from External Source to Blazor Scheduler
 
-A quick start Blazor project that helps you to learn how to drag an item from an external TreeView component and drop it as an appointment onto the [Blazor Scheduler](https://www.syncfusion.com/blazor-components/blazor-scheduler).
+A quick start Blazor project that helps you to learn how to drag an item from an external TreeView component and drop it as an appointment onto the [Blazor Scheduler](https://www.syncfusion.com/scheduler-sdk/blazor-scheduler) component.
 
 ## Features
 
@@ -11,27 +11,49 @@ A quick start Blazor project that helps you to learn how to drag an item from an
 
 ## Prerequisites
 
-* Visual Studio 2026 (or VS 2022 17.14+)
-* .NET 10 SDK
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-1. Checkout this project to your local machine
-2. Open `DragDropEvents/DragDropEvents.csproj` using Visual Studio 2026 (or VS 2022 17.14+)
-3. Build the solution to restore the required NuGet packages
-4. Press `F5` to start the application
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`DragDropEvents.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `DragDropEvents.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Documentation
 
 For detailed information and comprehensive guidance:
 
 * **Blazor Introduction**: https://blazor.syncfusion.com/documentation/introduction
-* **Schedule Component**: https://blazor.syncfusion.com/documentation/schedule/getting-started
-* **Drag and Drop Feature**: https://blazor.syncfusion.com/documentation/scheduler/appointments/#drag-and-drop-items-from-external-source
+* **Schedule Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
+* **Drag and Drop Feature**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/appointment-drag-and-drop#drag-and-drop-items-to-external-source
 
 ## Example
 
-View the live demonstration: https://blazor.syncfusion.com/demos/scheduler/external-drag-and-drop?theme=bootstrap4
+View the live demonstration: https://blazor.syncfusion.com/demos/scheduler/external-drag-and-drop?theme=fluent2
 
 ## Support
 
